@@ -1,0 +1,14 @@
+id: req-t1566
+name: T1566 Phishing Setup
+description: Drops a raw .eml phishing email for forensic analysis of spoofing and malicious links.
+tactic: initial-access
+technique_id: T1566
+technique_name: Phishing
+sub_technique: 
+tag: mitre
+executors:
+- name: sh
+  platform: linux
+  command: rm -rf /tmp/IA_Repo; git clone https://github.com/hacktifytechnologies/Initial-Access.git /tmp/IA_Repo; chmod +x /tmp/IA_Repo/T1566-Phishing/setup.sh; /tmp/IA_Repo/T1566-Phishing/setup.sh
+  payloads: []
+  parsers: []
