@@ -1,0 +1,14 @@
+id: req-t1669
+name: T1669 Wi-Fi Networks Setup
+description: Places an exported Windows Wireless LAN profile XML file leaking the PSK in cleartext.
+tactic: initial-access
+technique_id: T1669
+technique_name: Wi-Fi Networks
+sub_technique: 
+tag: mitre
+executors:
+- name: psh
+  platform: windows
+  command: if(Test-Path "$env:TEMP\IA_Repo"){Remove-Item -Recurse -Force "$env:TEMP\IA_Repo"}; git clone https://github.com/hacktifytechnologies/Initial-Access.git "$env:TEMP\IA_Repo"; & "$env:TEMP\IA_Repo\T1669-Wi-Fi_Networks\setup.ps1"
+  payloads: []
+  parsers: []
