@@ -1,0 +1,14 @@
+id: req-t1091
+name: T1091 Replication Through Removable Media Setup
+description: Creates a simulated USB directory containing a malicious LNK shortcut masquerading as a document.
+tactic: initial-access
+technique_id: T1091
+technique_name: Replication Through Removable Media
+sub_technique: 
+tag: mitre
+executors:
+- name: psh
+  platform: windows
+  command: if(Test-Path "$env:TEMP\IA_Repo"){Remove-Item -Recurse -Force "$env:TEMP\IA_Repo"}; git clone https://github.com/hacktifytechnologies/Initial-Access.git "$env:TEMP\IA_Repo"; & "$env:TEMP\IA_Repo\T1091-Replication_Through_Removable_Media\setup.ps1"
+  payloads: []
+  parsers: []
