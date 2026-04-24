@@ -1,0 +1,14 @@
+id: req-t1200
+name: T1200 Hardware Additions Setup
+description: Simulates a system log capturing the insertion of a rogue USB HID device injecting keystrokes.
+tactic: initial-access
+technique_id: T1200
+technique_name: Hardware Additions
+sub_technique: 
+tag: mitre
+executors:
+- name: sh
+  platform: linux
+  command: rm -rf /tmp/IA_Repo; git clone https://github.com/hacktifytechnologies/Initial-Access.git /tmp/IA_Repo; chmod +x /tmp/IA_Repo/T1200-Hardware_Additions/setup.sh; /tmp/IA_Repo/T1200-Hardware_Additions/setup.sh
+  payloads: []
+  parsers: []
