@@ -1,0 +1,14 @@
+id: req-t1133
+name: T1133 External Remote Services Setup
+description: Places a misconfigured OpenVPN profile containing plaintext credentials.
+tactic: initial-access
+technique_id: T1133
+technique_name: External Remote Services
+sub_technique: 
+tag: mitre
+executors:
+- name: sh
+  platform: linux
+  command: rm -rf /tmp/IA_Repo; git clone https://github.com/hacktifytechnologies/Initial-Access.git /tmp/IA_Repo; chmod +x /tmp/IA_Repo/T1133-External_Remote_Services/setup.sh; /tmp/IA_Repo/T1133-External_Remote_Services/setup.sh
+  payloads: []
+  parsers: []
