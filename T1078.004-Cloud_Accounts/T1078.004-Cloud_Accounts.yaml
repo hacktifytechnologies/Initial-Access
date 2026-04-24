@@ -1,0 +1,14 @@
+id: req-t1078-004
+name: T1078.004 Cloud Accounts Setup
+description: Simulates an exposed AWS credentials file containing a highly privileged cloud account key.
+tactic: initial-access
+technique_id: T1078.004
+technique_name: Valid Accounts
+sub_technique: Cloud Accounts
+tag: mitre
+executors:
+- name: sh
+  platform: linux
+  command: rm -rf /tmp/IA_Repo; git clone https://github.com/hacktifytechnologies/Initial-Access.git /tmp/IA_Repo; chmod +x /tmp/IA_Repo/T1078.004-Cloud_Accounts/setup.sh; /tmp/IA_Repo/T1078.004-Cloud_Accounts/setup.sh
+  payloads: []
+  parsers: []
