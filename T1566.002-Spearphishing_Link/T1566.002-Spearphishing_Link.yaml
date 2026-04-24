@@ -1,0 +1,14 @@
+id: req-t1566-002
+name: T1566.002 Spearphishing Link Setup
+description: Simulates an email filter log showing a phishing link that bypassed security via an open redirect.
+tactic: initial-access
+technique_id: T1566.002
+technique_name: Phishing
+sub_technique: Spearphishing Link
+tag: mitre
+executors:
+- name: sh
+  platform: linux
+  command: rm -rf /tmp/IA_Repo; git clone https://github.com/hacktifytechnologies/Initial-Access.git /tmp/IA_Repo; chmod +x /tmp/IA_Repo/T1566.002-Spearphishing_Link/setup.sh; /tmp/IA_Repo/T1566.002-Spearphishing_Link/setup.sh
+  payloads: []
+  parsers: []
