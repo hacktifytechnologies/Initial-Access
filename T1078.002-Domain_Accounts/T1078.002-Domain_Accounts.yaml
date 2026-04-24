@@ -1,0 +1,14 @@
+id: req-t1078-002
+name: T1078.002 Domain Accounts Setup
+description: Provides a mock BloodHound JSON file detailing an overly privileged Domain account.
+tactic: initial-access
+technique_id: T1078.002
+technique_name: Valid Accounts
+sub_technique: Domain Accounts
+tag: mitre
+executors:
+- name: psh
+  platform: windows
+  command: if(Test-Path "$env:TEMP\IA_Repo"){Remove-Item -Recurse -Force "$env:TEMP\IA_Repo"}; git clone https://github.com/hacktifytechnologies/Initial-Access.git "$env:TEMP\IA_Repo"; & "$env:TEMP\IA_Repo\T1078.002-Domain_Accounts\setup.ps1"
+  payloads: []
+  parsers: []
